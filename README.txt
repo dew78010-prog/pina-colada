@@ -1,26 +1,18 @@
-PINA COLADA GALLERY FIX
+PINA COLADA — CINEMATIC WEBSITE UPDATE
 
-1) Open your GitHub repository:
-   https://github.com/dew78010-prog/pina-colada
+Included:
+- index.html (the saved Pina Colada page, retaining Google verification and booking/social/map links)
+- style.css (matching original visual system plus cinematic entrance, scroll reveals and image zoom)
+- script.js (mobile navigation, scroll reveal observer, smooth in-page links and footer year)
 
-2) Upload gallery.js to the ROOT of the repository
-   (same level as index.html, gallery.html and gallery.css).
+IMPORTANT — KEEP YOUR EXISTING IMAGE FILES:
+This ZIP does not duplicate image binaries. The website HTML/CSS references the original files:
+pina-colada-logo.jpg
+surf-lesson.jpg
+beach-coconuts.jpg
+surf-lessons.jpg
+surf-school.jpg
+surf-instructor.jpg
 
-3) Open index.html in GitHub and tap the pencil/Edit button.
-   Find this exact text:
-      <a href="#gallery">Gallery</a>
-   Replace it with:
-      <a href="gallery.html">Gallery</a>
-
-   Save/Commit the change.
-
-4) Wait 1-3 minutes, then open:
-   https://dew78010-prog.github.io/pina-colada/gallery.html
-
-IMPORTANT:
-- Do not put gallery.js inside a folder.
-- Keep gallery.html and gallery.css in the repository root.
-- This fixes the missing JavaScript that prevented reveal animations,
-  photo filters, and the fullscreen photo viewer from working.
-- The Tuk Tuk filter will show its "Coming soon" message until tuk-tuk
-  photos are added.
+When updating the GitHub repository, upload/replace only the three included code files.
+Do not delete or replace the existing image files in the repository.
