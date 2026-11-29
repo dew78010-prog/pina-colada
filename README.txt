@@ -1,30 +1,30 @@
 PINA COLADA — CINEMATIC WEBSITE UPGRADE
-========================================
 
-This is a safe add-on package for the existing GitHub Pages website.
-It does NOT replace index.html, photos, the logo, or Google verification.
+This package is designed to preserve your existing website content and photos.
+It contains the missing JavaScript controller and the cinematic CSS layer.
 
-FILES
-- script.js: fixes the missing JavaScript file, mobile menu, reveal animations,
-  footer year, scroll state and image loading classes.
-- cinematic.css: adds polished motion, hover details and a scroll progress line.
+IMPORTANT: Your current GitHub repository already has index.html, style.css,
+cinematic.css and the existing image files. The GitHub inspection showed that
+script.js is missing and index.html does not load cinematic.css.
 
-INSTALL ON GITHUB (PHONE FRIENDLY)
-1. Open your repository: dew78010-prog/pina-colada
-2. Add a new file named: script.js
-   Paste the full contents of script.js and commit it.
-   Your existing index.html already loads script.js, so no HTML edit is needed.
-3. Add a new file named: cinematic.css
-   Paste the full contents of cinematic.css and commit it.
-4. Open index.html and find the existing line:
-   <link rel="stylesheet" href="style.css">
+UPLOAD STEPS (GitHub mobile/browser):
+1. Open your repository: https://github.com/Dew78010-prog/pina-colada
+2. Add the included script.js to the repository root (same folder as index.html).
+3. Replace the existing cinematic.css with the included cinematic.css.
+4. Open index.html and find:
+     <link rel="stylesheet" href="style.css">
    Immediately after it, add:
-   <link rel="stylesheet" href="cinematic.css">
-   Save/commit index.html.
+     <link rel="stylesheet" href="cinematic.css">
+5. Save/commit the changes.
 
-IMPORTANT
-- Do NOT delete or replace the existing Google verification meta tag.
-- Do NOT delete or rename any existing photos or pina-colada-logo.jpg.
-- Keep all current image filenames exactly as they are.
-- This ZIP intentionally contains only the two new add-on files and this guide;
-  your existing website assets remain in the GitHub repository.
+DO NOT delete or replace your existing image files.
+DO NOT remove or change the Google site verification meta tag.
+DO NOT change your WhatsApp, Instagram, email or Google Maps details.
+
+The script fixes the missing interactions: mobile navigation open/close,
+Escape/outside-click closing, footer year, scroll reveal, header scroll state,
+scroll progress, and image-loaded animation classes. If JavaScript animation
+observation is unsupported, content remains visible instead of staying hidden.
+
+After upload, test the site on mobile: menu, section links, WhatsApp buttons,
+images, map, and reduced-motion accessibility.
